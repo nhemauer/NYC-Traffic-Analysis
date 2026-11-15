@@ -36,4 +36,4 @@ Ask questions in plain English about NYC yellow taxi trips from 2011 to today. A
 ## Website
 
 - Hosted on Firebase
-- GitHub Actions redeploys it whenever the [site's repo](https://github.com/nhemauer/Personal-Website) changes.
+- GitHub Actions redeploys it whenever the site's repo changes.
